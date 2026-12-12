@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PlaceTrack | Student Placement Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Place<span>Track</span></div>
+    <p>Student Placement Tracker</p>
+  </header>
+
+  <main class="container">
+    <section class="welcome">
+      <div>
+        <p class="eyebrow">YOUR CAREER, ORGANIZED</p>
+        <h1>Placement Dashboard</h1>
+        <p class="muted">Keep track of your applications and preparation in one place.</p>
+      </div>
+      <div class="date" id="today"></div>
+    </section>
+
+    <section class="stats">
+      <article class="stat-card"><p>Total Applications</p><h2 id="totalCount">0</h2></article>
+      <article class="stat-card"><p>Interviews</p><h2 id="interviewCount">0</h2></article>
+      <article class="stat-card"><p>Selected</p><h2 id="selectedCount">0</h2></article>
+      <article class="stat-card"><p>Rejected</p><h2 id="rejectedCount">0</h2></article>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading">
+        <div><h2>Add an application</h2><p class="muted">Save a company you have applied to.</p></div>
+      </div>
+      <form id="applicationForm" class="form-grid">
+        <label>Company name<input id="company" type="text" placeholder="e.g. TCS" required></label>
+        <label>Job role<input id="role" type="text" placeholder="e.g. Graduate Engineer Trainee" required></label>
+        <label>Application date<input id="date" type="date" required></label>
+        <label>Status
+          <select id="status">
+            <option>Applied</option><option>Interview</option><option>Selected</option><option>Rejected</option>
+          </select>
+        </label>
+        <button type="submit">+ Add application</button>
+      </form>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading list-heading">
+        <div><h2>My applications</h2><p class="muted">Update or remove an application whenever needed.</p></div>
+        <input id="search" class="search" type="search" placeholder="Search company...">
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Company</th><th>Job role</th><th>Date</th><th>Status</th><th>Action</th></tr></thead>
+          <tbody id="applicationList"></tbody>
+        </table>
+      </div>
+      <p id="emptyMessage" class="empty">No applications yet. Add your first company above.</p>
+    </section>
+
+    <section class="panel preparation">
+      <div><h2>Placement preparation</h2><p class="muted">A simple checklist to stay consistent.</p></div>
+      <label><input type="checkbox"> Practice Java / DSA</label>
+      <label><input type="checkbox"> Revise aptitude</label>
+      <label><input type="checkbox"> Update resume</label>
+      <label><input type="checkbox"> Practice interview questions</label>
+    </section>
+  </main>
+  <footer>PlaceTrack · Built with HTML, CSS and JavaScript</footer>
+  <script src="script.js"></script>
+</body>
+</html>
